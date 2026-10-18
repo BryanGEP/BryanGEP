@@ -69,6 +69,7 @@ Interfaces móviles y sistemas de diseño en Figma (variables, componentes con v
       <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
       <img src="https://img.shields.io/badge/Claude_Design-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
       <img src="https://img.shields.io/badge/Google_Stitch-4285F4?style=flat-square&logo=google&logoColor=white"/>
+            <br/><br/>▶️ <a href="https://design-screen-companion.lovable.app">Ver demo en vivo</a>
     </td>
   </tr>
   <!-- NUEVO PROYECTO DE DISEÑO: copia desde <tr> hasta </tr> de arriba, pégalo aquí y cambia el repo, la imagen, el título, la descripción y los badges -->
