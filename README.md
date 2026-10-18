@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Agentes+de+IA+y+Machine+Learning;Desarrollo+Web+Full-Stack;Construyo+soluciones+de+principio+a+fin" alt="typing"/>
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Agentes+de+IA+y+Machine+Learning;Desarrollo+Web+Full-Stack;Dise%C3%B1o+UI%2FUX+con+IA;Construyo+soluciones+de+principio+a+fin" alt="typing"/>
 </p>
 
 <p align="center">
@@ -22,6 +22,7 @@ Estudiante de **Ingeniería en Sistemas Computacionales** con especialidad en **
 - Egresado de la 1.ª generación del **CPFIA** (Centro Público de Formación en IA, INFOTEC).
 - Certificado **Oracle Cloud Infrastructure 2025 AI Foundations Associate**.
 - Enfocado en IA, agentes conversacionales, machine learning y desarrollo web full-stack.
+- Diseño interfaces móviles con sistemas de diseño en Figma, apoyándome en herramientas de IA (Claude Design y Google Stitch).
 - Cursando mi último año, preparando mis residencias profesionales.
 - Tancítaro, Michoacán, México.
 
@@ -40,6 +41,7 @@ Estudiante de **Ingeniería en Sistemas Computacionales** con especialidad en **
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ### Estadísticas
 
@@ -52,7 +54,25 @@ Estudiante de **Ingeniería en Sistemas Computacionales** con especialidad en **
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=BryanGEP&theme=tokyonight&hide_border=true" alt="streak"/>
 </p>
 
+### Diseño UI/UX
 
+Interfaces móviles y sistemas de diseño en Figma (variables, componentes con variantes y pantallas armadas con instancias), explorando el diseño asistido por IA:
+
+<table>
+  <tr>
+    <td width="300">
+      <a href="https://github.com/BryanGEP/nido-app-diseno"><img src="https://raw.githubusercontent.com/BryanGEP/nido-app-diseno/main/assets/portada.png" width="300" alt="Nido"/></a>
+    </td>
+    <td>
+      <b><a href="https://github.com/BryanGEP/nido-app-diseno">Nido · App para residentes de coliving</a></b><br/>
+      Concepto de app móvil en dos versiones para comparar flujos: <b>Claude Design</b> (sistema primero) y <b>Google Stitch + Claude</b> (pantallas primero, convertidas después en sistema de diseño en Figma).<br/><br/>
+      <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Claude_Design-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Google_Stitch-4285F4?style=flat-square&logo=google&logoColor=white"/>
+    </td>
+  </tr>
+  <!-- NUEVO PROYECTO DE DISEÑO: copia desde <tr> hasta </tr> de arriba, pégalo aquí y cambia el repo, la imagen, el título, la descripción y los badges -->
+</table>
 
 ### Agentes de IA
 
