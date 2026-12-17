@@ -1,7 +1,6 @@
-<h1 align="center">Bryan Gael Esquivel Pérez</h1>
-
+<!-- Banner -->
 <p align="center">
-  <b>Computer Systems Engineering · AI &amp; Software Development</b>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Bryan%20Gael%20Esquivel%20P%C3%A9rez&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Systems%20Engineering%20%7C%20AI%20%26%20Software%20Development&descSize=16&descAlignY=55" alt="Bryan Gael Esquivel Pérez"/>
 </p>
 
 <p align="center">
@@ -22,17 +21,24 @@
 
 ### About me
 
-Final-year **Computer Systems Engineering** student at TecNM Jiquilpan (Mexico), specializing in **intelligent web and mobile applications**. I like building things end to end: from the AI model to the app that puts it in people's hands.
+I'm a final-year Computer Systems Engineering student at TecNM Jiquilpan, in Mexico. I like taking an idea all the way from the model to something people can actually use. Most of what I build sits where AI meets software: agents that call real tools, retrieval systems that I measure instead of guess, and web apps that put a model behind a clean interface.
 
-- 💼 **Development intern at Mutuo Vive** (Guadalajara) — UI/UX and mobile apps with AI design tools (Google Stitch, Claude Design).
-- 🎓 Graduate of the 1st cohort of **CPFIA**, the Mexican government's AI training program (INFOTEC).
-- ☁️ **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate**.
-- 🧠 Focused on AI agents, RAG, machine learning and full-stack development. Python is my main language.
-- 📍 Michoacán, Mexico — open to relocation.
+**Right now**
+
+- Development intern at **Mutuo Vive** in Guadalajara, designing and building mobile interfaces with AI design tools (Google Stitch, Claude Design).
+- Maintaining **[qcorre](https://github.com/BryanGEP/qcorre)**, an open source terminal tool published on PyPI.
+- Going deeper into RAG evaluation and MCP servers.
+
+**Background**
+
+- Graduate of the first cohort of **CPFIA**, the Mexican government's AI training program (INFOTEC).
+- **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate**.
+- Python is my main language; I also work with TypeScript, SQL and Kotlin.
+- Based in Michoacán, Mexico, and open to relocating.
 
 ---
 
-### ⭐ Featured projects
+### Featured projects
 
 <table>
   <tr>
@@ -75,13 +81,13 @@ Final-year **Computer Systems Engineering** student at TecNM Jiquilpan (Mexico),
 
 ---
 
-### 🤖 AI agents and LLMs
+### AI agents and LLMs
 
 - **[Calendar agent (Claude)](https://github.com/BryanGEP/agente-calendario-claude)** — Manages Google Calendar in natural language with the Claude API and *tool use*: creates, reads, updates and deletes events. Twin version with [Groq](https://github.com/BryanGEP/agente-calendario-groq) to compare providers.
 - **[Farm-store sales agent](https://github.com/BryanGEP/agente-vendedor-agricola)** — LangChain/LangGraph agent that searches a Supabase catalog, calculates dosages, converts currency and records orders after the customer confirms.
 - **[Conversational agent (Groq)](https://github.com/BryanGEP/agente-conversacional-groq)** — Terminal chatbot with short-term memory; the base the other agents grew from.
 
-### 🧪 Machine learning and computer vision
+### Machine learning and computer vision
 
 Complete apps (backend + frontend + Docker) built around ML models, several deployed on Google Cloud:
 
@@ -89,7 +95,7 @@ Complete apps (backend + frontend + Docker) built around ML models, several depl
 - **[Student graduation prediction](https://github.com/BryanGEP/prediccion-egreso)** — Predicts the probability of graduating from academic factors.
 - **[Flower classification](https://github.com/BryanGEP/clasificacion-flores)** · **[Handwritten digit recognition](https://github.com/BryanGEP/reconocimiento-numeros)** · **[Data analysis and ML](https://github.com/BryanGEP/analisis-datos-ml)**
 
-### 🎨 UI/UX design with AI
+### UI/UX design with AI
 
 <table>
   <tr>
@@ -103,12 +109,12 @@ Complete apps (backend + frontend + Docker) built around ML models, several depl
       <img src="https://img.shields.io/badge/Claude_Design-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
       <img src="https://img.shields.io/badge/Google_Stitch-4285F4?style=flat-square&logo=google&logoColor=white"/>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <br/><br/>▶️ <a href="https://design-screen-companion.lovable.app">Live demo</a>
+      <br/><br/><a href="https://design-screen-companion.lovable.app">Live demo</a>
     </td>
   </tr>
 </table>
 
-### 🌐 Web, backend and more
+### Web, backend and more
 
 - **[Microservices](https://github.com/BryanGEP/Microservicios)** — Microservice architecture with NestJS, Prisma and an API Gateway.
 - **[LR compiler (KIA)](https://github.com/BryanGEP/compilador-lr)** — Teaching compiler on the web: lexical, syntactic (LR parser) and semantic analysis, and C code generation.
@@ -125,7 +131,7 @@ Complete apps (backend + frontend + Docker) built around ML models, several depl
 
 ---
 
-### 🛠️ Tech stack
+### Tech stack
 
 **Languages**<br/>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -165,7 +171,7 @@ Complete apps (backend + frontend + Docker) built around ML models, several depl
 
 ---
 
-### 📊 GitHub stats
+### GitHub stats
 
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=BryanGEP&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
@@ -179,13 +185,20 @@ Complete apps (backend + frontend + Docker) built around ML models, several depl
 
 ### Sobre mí
 
-Estudiante de último año de **Ingeniería en Sistemas Computacionales** en el TecNM Jiquilpan, con especialidad en **Desarrollo de Aplicaciones Inteligentes Web-Móvil**. Me gusta construir soluciones de principio a fin: desde el modelo de IA hasta la aplicación que lo pone en manos de la gente.
+Soy estudiante de último año de Ingeniería en Sistemas Computacionales en el TecNM Jiquilpan, en México. Me gusta llevar una idea desde el modelo hasta algo que la gente pueda usar de verdad. Casi todo lo que construyo está donde la IA se junta con el software: agentes que usan herramientas reales, sistemas de recuperación que mido en lugar de suponer y aplicaciones web que ponen un modelo detrás de una interfaz clara.
 
-- 💼 **Practicante de Desarrollo en Mutuo Vive** (Guadalajara): UI/UX y apps móviles con herramientas de diseño con IA (Google Stitch, Claude Design).
-- 🎓 Egresado de la 1.ª generación del **CPFIA** (Centro Público de Formación en IA, INFOTEC).
-- ☁️ Certificado **Oracle Cloud Infrastructure 2025 AI Foundations Associate**.
-- 🧠 Enfocado en agentes de IA, RAG, machine learning y desarrollo full-stack. Python es mi lenguaje principal.
-- 📍 Michoacán, México; disponible para reubicarme.
+**Ahora mismo**
+
+- Practicante de Desarrollo en **Mutuo Vive**, en Guadalajara: diseño y construyo interfaces móviles con herramientas de diseño con IA (Google Stitch, Claude Design).
+- Mantengo **[qcorre](https://github.com/BryanGEP/qcorre)**, una herramienta de terminal open source publicada en PyPI.
+- Profundizando en la evaluación de RAG y en servidores MCP.
+
+**Trayectoria**
+
+- Egresado de la primera generación del **CPFIA** (Centro Público de Formación en IA, INFOTEC).
+- Certificado **Oracle Cloud Infrastructure 2025 AI Foundations Associate**.
+- Python es mi lenguaje principal; también trabajo con TypeScript, SQL y Kotlin.
+- Vivo en Michoacán, México, y estoy disponible para reubicarme.
 
 ### Proyectos destacados
 
