@@ -1,62 +1,94 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Bryan%20Gael%20Esquivel%20P%C3%A9rez&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Ingenier%C3%ADa%20en%20Sistemas%20Computacionales%20%7C%20IA%20y%20Desarrollo%20Web-M%C3%B3vil&descSize=16&descAlignY=55" alt="banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Bryan%20Gael%20Esquivel%20P%C3%A9rez&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Systems%20Engineering%20%7C%20AI%20%26%20Software%20Development&descSize=16&descAlignY=55" alt="banner"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Agentes+de+IA+y+Machine+Learning;Desarrollo+Web+Full-Stack;Dise%C3%B1o+UI%2FUX+con+IA;Construyo+soluciones+de+principio+a+fin" alt="typing"/>
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=640&lines=AI+agents%2C+RAG+and+MCP;Full-stack+web+and+microservices;Machine+learning+and+computer+vision;UI%2FUX+design+with+AI+tools" alt="typing"/>
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/bryan-esquivel-perez"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/BryanGEP"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://pypi.org/project/qcorre/"><img src="https://img.shields.io/badge/PyPI-qcorre-3775A9?style=for-the-badge&logo=pypi&logoColor=white"/></a>
   <a href="https://bgep.itch.io"><img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white"/></a>
+</p>
+
+<p align="center">
+  English · <a href="#versión-en-español">Español</a>
 </p>
 
 ---
 
-### Sobre mí
+### About me
 
-Estudiante de **Ingeniería en Sistemas Computacionales** con especialidad en **Desarrollo de Aplicaciones Inteligentes Web-Móvil** en el Instituto Tecnológico de Jiquilpan (TecNM). Me enfoco en construir soluciones completas de principio a fin: desde el modelo de IA hasta la aplicación que lo pone en manos de la gente.
+Final-year **Computer Systems Engineering** student at TecNM Jiquilpan (Mexico), specializing in **intelligent web and mobile applications**. I like building things end to end: from the AI model to the app that puts it in people's hands.
 
-- Egresado de la 1.ª generación del **CPFIA** (Centro Público de Formación en IA, INFOTEC).
-- Certificado **Oracle Cloud Infrastructure 2025 AI Foundations Associate**.
-- Enfocado en IA, agentes conversacionales, machine learning y desarrollo web full-stack.
-- Diseño interfaces móviles con sistemas de diseño en Figma, apoyándome en herramientas de IA (Claude Design y Google Stitch).
-- Cursando mi último año, preparando mis residencias profesionales.
-- Tancítaro, Michoacán, México.
+- 💼 **Development intern at Mutuo Vive** (Guadalajara) — UI/UX and mobile apps with AI design tools (Google Stitch, Claude Design).
+- 🎓 Graduate of the 1st cohort of **CPFIA**, the Mexican government's AI training program (INFOTEC).
+- ☁️ **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate**.
+- 🧠 Focused on AI agents, RAG, machine learning and full-stack development. Python is my main language.
+- 📍 Michoacán, Mexico — open to relocation.
 
-### Tecnologías
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+### ⭐ Featured projects
 
-### Estadísticas
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/BryanGEP/qcorre"><img src="https://raw.githubusercontent.com/BryanGEP/qcorre/main/docs/demo.gif" alt="qcorre demo"/></a>
+      <h4><a href="https://github.com/BryanGEP/qcorre">qcorre</a> · open source</h4>
+      Terminal dashboard that shows what's running on your machine <b>grouped by project</b> (ports, uptime, orphan processes) and explains <b>git in plain language</b>. Published on PyPI, with CI and bilingual docs. Windows, macOS and Linux.<br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Textual_TUI-222?style=flat-square"/>
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+      <br/><code>pipx install qcorre</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://bryangep.github.io/casco-led/"><img src="https://raw.githubusercontent.com/BryanGEP/casco-led/main/docs/visera.gif" alt="LED helmet visor"/></a>
+      <h4><a href="https://github.com/BryanGEP/casco-led">Casco LED</a> · <a href="https://bryangep.github.io/casco-led/">live app</a></h4>
+      I <b>reverse-engineered the Bluetooth protocol</b> of an LED helmet and replaced its limited official app with a single-file web app: gallery, pixel-art animation editor, scrolling text and GIF import. Works from a phone or PC, nothing to install.<br/><br/>
+      <img src="https://img.shields.io/badge/Web_Bluetooth-3B5BFF?style=flat-square"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/BryanGEP/AgroIA-Web">AgroIA-Web</a> + <a href="https://github.com/BryanGEP/AgroIA">AgroIA</a> · team project</h4>
+      Platform for avocado growers: online store, AI assistant and <b>disease diagnosis from a photo</b>. 14 containers: Django + FastAPI microservices, JWT gateway, PostgreSQL, MongoDB and Redis Streams events. The agent uses <b>RAG (pgvector)</b>, rules, Bayes and an <b>MCP server</b> with 7 tools; the vision model is a VGG16 served in ONNX.<br/><br/>
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/BryanGEP/banco-pruebas-chunking-embeddings">RAG benchmark in Spanish</a></h4>
+      Reproducible benchmark that <b>measures</b> which chunking, embedding model and search type retrieves best: 19 configurations against a hand-checked golden set, dev/test split and bootstrap confidence intervals. Compares bge-m3, Gemini, Voyage and MiniLM, plus hybrid search.<br/><br/>
+      <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Embeddings-555?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Evaluation-555?style=flat-square"/>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=BryanGEP&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BryanGEP&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=jupyter%20notebook" alt="top langs"/>
-</p>
+---
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BryanGEP&theme=tokyonight&hide_border=true" alt="streak"/>
-</p>
+### 🤖 AI agents and LLMs
 
-### Diseño UI/UX
+- **[Calendar agent (Claude)](https://github.com/BryanGEP/agente-calendario-claude)** — Manages Google Calendar in natural language with the Claude API and *tool use*: creates, reads, updates and deletes events. Twin version with [Groq](https://github.com/BryanGEP/agente-calendario-groq) to compare providers.
+- **[Farm-store sales agent](https://github.com/BryanGEP/agente-vendedor-agricola)** — LangChain/LangGraph agent that searches a Supabase catalog, calculates dosages, converts currency and records orders after the customer confirms.
+- **[Conversational agent (Groq)](https://github.com/BryanGEP/agente-conversacional-groq)** — Terminal chatbot with short-term memory; the base the other agents grew from.
 
-Interfaces móviles y sistemas de diseño en Figma (variables, componentes con variantes y pantallas armadas con instancias), explorando el diseño asistido por IA:
+### 🧪 Machine learning and computer vision
+
+Complete apps (backend + frontend + Docker) built around ML models, several deployed on Google Cloud:
+
+- **[Avocado disease detection](https://github.com/BryanGEP/deteccion-aguacate)** — Classifies avocados (healthy / scab / anthracnose) with a CNN and transfer learning (VGG16), removing the background automatically with rembg.
+- **[Student graduation prediction](https://github.com/BryanGEP/prediccion-egreso)** — Predicts the probability of graduating from academic factors.
+- **[Flower classification](https://github.com/BryanGEP/clasificacion-flores)** · **[Handwritten digit recognition](https://github.com/BryanGEP/reconocimiento-numeros)** · **[Data analysis and ML](https://github.com/BryanGEP/analisis-datos-ml)**
+
+### 🎨 UI/UX design with AI
 
 <table>
   <tr>
@@ -64,52 +96,114 @@ Interfaces móviles y sistemas de diseño en Figma (variables, componentes con v
       <a href="https://github.com/BryanGEP/nido-app-diseno"><img src="https://raw.githubusercontent.com/BryanGEP/nido-app-diseno/main/assets/portada.png" width="300" alt="Nido"/></a>
     </td>
     <td>
-      <b><a href="https://github.com/BryanGEP/nido-app-diseno">Nido · App para residentes de coliving</a></b><br/>
-      Concepto de app móvil en dos versiones para comparar flujos: <b>Claude Design</b> (sistema primero) y <b>Google Stitch + Claude</b> (pantallas primero, convertidas después en sistema de diseño en Figma).<br/><br/>
+      <b><a href="https://github.com/BryanGEP/nido-app-diseno">Nido · coliving app</a></b><br/>
+      Mobile app concept designed two ways to compare workflows: <b>Claude Design</b> (system first) and <b>Google Stitch + Claude</b> (screens first, then turned into a Figma design system). The <a href="https://github.com/BryanGEP/nido-app-prototipo">prototype</a> takes it to a navigable React app.<br/><br/>
       <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
       <img src="https://img.shields.io/badge/Claude_Design-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
       <img src="https://img.shields.io/badge/Google_Stitch-4285F4?style=flat-square&logo=google&logoColor=white"/>
-            <br/><br/>▶️ <a href="https://design-screen-companion.lovable.app">Ver demo en vivo</a>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+      <br/><br/>▶️ <a href="https://design-screen-companion.lovable.app">Live demo</a>
     </td>
   </tr>
-  <!-- NUEVO PROYECTO DE DISEÑO: copia desde <tr> hasta </tr> de arriba, pégalo aquí y cambia el repo, la imagen, el título, la descripción y los badges -->
 </table>
 
-### Agentes de IA
+### 🌐 Web, backend and more
 
-Agentes conversacionales en Python, desde un chatbot base hasta agentes con *tool use* (function calling) que ejecutan acciones reales:
+- **[Microservices](https://github.com/BryanGEP/Microservicios)** — Microservice architecture with NestJS, Prisma and an API Gateway.
+- **[LR compiler (KIA)](https://github.com/BryanGEP/compilador-lr)** — Teaching compiler on the web: lexical, syntactic (LR parser) and semantic analysis, and C code generation.
+- **[Programadorus nocturnus](https://github.com/BryanGEP/programadorus-nocturnus)** — A parody nature documentary that explains MCP, made with free AI tools. Audio mixing and video editing are automated with Python + ffmpeg.
+- **[Unity game](https://github.com/BryanGEP/videojuego-unity)** — 2D platformer set in my university. [Play it here](https://bgep.itch.io/proyectotecnm).
 
-- **[Agente Conversacional (Groq)](https://github.com/BryanGEP/agente-conversacional-groq)** — Chatbot base en terminal con memoria de corto plazo (modelo `gpt-oss-120b` vía Groq). La base de la que nacieron los siguientes.
-- **[Agente de Calendario (Claude)](https://github.com/BryanGEP/agente-calendario-claude)** — Gestiona Google Calendar en lenguaje natural con la API de Claude y *tool use*: crea, consulta, modifica y elimina eventos.
-- **[Agente de Calendario (Groq)](https://github.com/BryanGEP/agente-calendario-groq)** — La versión gemela con la API de Groq, para comparar cómo cambia la integración entre proveedores.
-- **[AgroIA](https://github.com/BryanGEP/AgroIA)** — Agente conversacional de apoyo al cultivo del aguacate (LangChain + FastAPI). Proyecto en equipo con metodología Scrum.
+<details>
+<summary><b>Coursework</b></summary>
+<br/>
 
-### Aplicaciones Web y Microservicios
+[Programming fundamentals](https://github.com/BryanGEP/fundamentos-programacion) · [Data structures](https://github.com/BryanGEP/estructura-de-datos) · [Web programming](https://github.com/BryanGEP/programacion-web) · [Assembly](https://github.com/BryanGEP/ensamblador) · [StylishSteps (MongoDB)](https://github.com/BryanGEP/stylishsteps-mongodb) · [Networking (Packet Tracer)](https://github.com/BryanGEP/redes-packet-tracer) · [Arduino](https://github.com/BryanGEP/arduino-practicas) · [LabVIEW](https://github.com/BryanGEP/practicas-labview) · [LogixPro (PLC)](https://github.com/BryanGEP/practicas-logixpro) · [Logic and functional programming](https://github.com/BryanGEP/programacion-logica-funcional)
 
-- **[AgroIA-Web](https://github.com/BryanGEP/AgroIA-Web)** — Plataforma del agronegocio del aguacate: tienda en línea, asistente AgroIA y diagnóstico de enfermedades por imagen. Arquitectura de microservicios sobre Django.
-- **[Microservicios](https://github.com/BryanGEP/Microservicios)** — Proyectos con arquitectura de microservicios usando NestJS, Prisma y un API Gateway.
+</details>
 
-### Machine Learning y Visión por Computadora
+---
 
-Aplicaciones completas (backend + frontend + Docker) construidas alrededor de modelos de ML, varias desplegadas en Google Cloud:
+### 🛠️ Tech stack
 
-- **[Detección de enfermedades en aguacate](https://github.com/BryanGEP/deteccion-aguacate)** — Clasifica aguacates (sano / roña / antracnosis) con CNN y Transfer Learning (VGG16).
-- **[Clasificación de flores](https://github.com/BryanGEP/clasificacion-flores)** — Reconoce 5 tipos de flores con una red convolucional.
-- **[Reconocimiento de números](https://github.com/BryanGEP/reconocimiento-numeros)** — Reconoce dígitos dibujados a mano (MNIST, red densa vs. convolucional).
-- **[Predicción de egreso estudiantil](https://github.com/BryanGEP/prediccion-egreso)** — Predice la probabilidad de egreso según factores académicos.
-- **[Análisis de datos y ML](https://github.com/BryanGEP/analisis-datos-ml)** — Colección de prácticas: EDA, pandas, perceptrón y redes neuronales.
+**Languages**<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### Otros destacados
+**AI and data**<br/>
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
 
-- **[Videojuego en Unity](https://github.com/BryanGEP/videojuego-unity)** — Plataformero 2D ambientado en mi tecnológico. [Jugar aquí](https://bgep.itch.io/proyectotecnm).
-- **[Compilador didáctico LR (KIA)](https://github.com/BryanGEP/compilador-lr)** — Compilador web con análisis léxico, sintáctico (parser LR), semántico y generación de código C.
+**Web and backend**<br/>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
-### Fundamentos y materias
+**Data and infrastructure**<br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
-[Fundamentos de Programación](https://github.com/BryanGEP/fundamentos-programacion) · [Estructura de Datos](https://github.com/BryanGEP/estructura-de-datos) · [Programación Web](https://github.com/BryanGEP/programacion-web) · [Ensamblador](https://github.com/BryanGEP/ensamblador) · [StylishSteps (MongoDB)](https://github.com/BryanGEP/stylishsteps-mongodb) · [Redes (Packet Tracer)](https://github.com/BryanGEP/redes-packet-tracer) · [Arduino](https://github.com/BryanGEP/arduino-practicas) · [LabVIEW](https://github.com/BryanGEP/practicas-labview) · [LogixPro (PLC)](https://github.com/BryanGEP/practicas-logixpro) · [Programación Lógica y Funcional](https://github.com/BryanGEP/programacion-logica-funcional)
+**Tools**<br/>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 
-### Contacto
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bryan-esquivel-perez)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BryanGEP)
-[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://bgep.itch.io)
+### 📊 GitHub stats
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=BryanGEP&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BryanGEP&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=jupyter%20notebook" alt="top languages"/>
+</p>
+
+---
+
+<details>
+<summary><h3>Versión en español</h3></summary>
+
+### Sobre mí
+
+Estudiante de último año de **Ingeniería en Sistemas Computacionales** en el TecNM Jiquilpan, con especialidad en **Desarrollo de Aplicaciones Inteligentes Web-Móvil**. Me gusta construir soluciones de principio a fin: desde el modelo de IA hasta la aplicación que lo pone en manos de la gente.
+
+- 💼 **Practicante de Desarrollo en Mutuo Vive** (Guadalajara): UI/UX y apps móviles con herramientas de diseño con IA (Google Stitch, Claude Design).
+- 🎓 Egresado de la 1.ª generación del **CPFIA** (Centro Público de Formación en IA, INFOTEC).
+- ☁️ Certificado **Oracle Cloud Infrastructure 2025 AI Foundations Associate**.
+- 🧠 Enfocado en agentes de IA, RAG, machine learning y desarrollo full-stack. Python es mi lenguaje principal.
+- 📍 Michoacán, México; disponible para reubicarme.
+
+### Proyectos destacados
+
+- **[qcorre](https://github.com/BryanGEP/qcorre)** (open source): panel en la terminal que muestra qué procesos corren en tu máquina agrupados por proyecto (puertos, tiempo, huérfanos) y explica git en lenguaje sencillo. Publicado en PyPI, con CI y documentación en inglés y español.
+- **[AgroIA-Web](https://github.com/BryanGEP/AgroIA-Web) + [AgroIA](https://github.com/BryanGEP/AgroIA)** (en equipo): plataforma para productores de aguacate con tienda, asistente de IA y diagnóstico de enfermedades por foto. 14 contenedores con microservicios en Django y FastAPI; el agente usa RAG con pgvector, reglas, Bayes y un servidor MCP con 7 herramientas.
+- **[Banco de pruebas de RAG en español](https://github.com/BryanGEP/banco-pruebas-chunking-embeddings)**: mide qué chunking, modelo de embeddings y tipo de búsqueda recupera mejor, con 19 configuraciones, golden set revisado a mano e intervalos de confianza.
+- **[Casco LED](https://github.com/BryanGEP/casco-led)**: descifré el protocolo Bluetooth de un casco LED y lo reemplacé con una app web de un solo archivo, con galería, editor de pixel art, texto e importación de GIFs.
+
+### Más proyectos
+
+- **Agentes de IA:** [agente de calendario con Claude](https://github.com/BryanGEP/agente-calendario-claude) (y su versión con [Groq](https://github.com/BryanGEP/agente-calendario-groq)), [agente vendedor agrícola](https://github.com/BryanGEP/agente-vendedor-agricola) con LangChain y Supabase, y el [agente conversacional base](https://github.com/BryanGEP/agente-conversacional-groq).
+- **Machine learning:** [detección de enfermedades en aguacate](https://github.com/BryanGEP/deteccion-aguacate), [predicción de egreso](https://github.com/BryanGEP/prediccion-egreso), [clasificación de flores](https://github.com/BryanGEP/clasificacion-flores), [reconocimiento de números](https://github.com/BryanGEP/reconocimiento-numeros) y [análisis de datos](https://github.com/BryanGEP/analisis-datos-ml).
+- **Diseño UI/UX:** [Nido](https://github.com/BryanGEP/nido-app-diseno), app de coliving diseñada con Claude Design y Google Stitch, con su [prototipo navegable](https://github.com/BryanGEP/nido-app-prototipo).
+- **Web y otros:** [microservicios con NestJS](https://github.com/BryanGEP/Microservicios), [compilador LR](https://github.com/BryanGEP/compilador-lr), [Programadorus nocturnus](https://github.com/BryanGEP/programadorus-nocturnus) (documental parodia sobre MCP hecho con IA) y un [videojuego en Unity](https://github.com/BryanGEP/videojuego-unity).
+
+</details>
+
+---
+
+<p align="center">
+  <a href="https://linkedin.com/in/bryan-esquivel-perez"><img src="https://img.shields.io/badge/Let's_connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+</p>
