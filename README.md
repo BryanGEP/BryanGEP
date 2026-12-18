@@ -1,6 +1,5 @@
-<!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Bryan%20Gael%20Esquivel%20P%C3%A9rez&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Systems%20Engineering%20%7C%20AI%20%26%20Software%20Development&descSize=16&descAlignY=55" alt="Bryan Gael Esquivel Pérez"/>
+  <img src="assets/banner.svg" width="100%" alt="Bryan Gael Esquivel Pérez — AI &amp; Software Developer"/>
 </p>
 
 <p align="center">
