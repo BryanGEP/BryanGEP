@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Bryan Gael Esquivel Pérez — AI &amp; Software Developer"/>
+  <img src="assets/banner.webp" width="100%" alt="Bryan Gael Esquivel Pérez — AI &amp; Software Developer"/>
 </p>
 
 <p align="center">
