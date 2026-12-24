@@ -24,7 +24,7 @@ I'm a final-year Computer Systems Engineering student at TecNM Jiquilpan, in Mex
 
 **Right now**
 
-- Development intern at **Mutuo Vive** in Guadalajara, designing and building mobile interfaces with AI design tools (Google Stitch, Claude Design).
+- Development intern at **Mutuo Vive** in Guadalajara, working on the company's web products: I helped build the [Bottura](https://bottura.mx) rentals site and I'm building the new Mutuo Vive site with its own booking engine.
 - Maintaining **[qcorre](https://github.com/BryanGEP/qcorre)**, an open source terminal tool published on PyPI.
 - Going deeper into RAG evaluation and MCP servers.
 
@@ -188,7 +188,7 @@ Soy estudiante de último año de Ingeniería en Sistemas Computacionales en el 
 
 **Ahora mismo**
 
-- Practicante de Desarrollo en **Mutuo Vive**, en Guadalajara: diseño y construyo interfaces móviles con herramientas de diseño con IA (Google Stitch, Claude Design).
+- Practicante de Desarrollo en **Mutuo Vive**, en Guadalajara, en los productos web de la empresa: participé en el sitio de rentas de [Bottura](https://bottura.mx) y desarrollo el nuevo sitio de Mutuo Vive con su propio motor de reservas.
 - Mantengo **[qcorre](https://github.com/BryanGEP/qcorre)**, una herramienta de terminal open source publicada en PyPI.
 - Profundizando en la evaluación de RAG y en servidores MCP.
 
